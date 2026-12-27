@@ -1,0 +1,55 @@
+body {
+    padding: 30px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.controls {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+input[type="number"] {
+    width: 90px;
+    padding: 8px;
+    border: 1px solid #CCC;
+    font-size: 14px;
+}
+
+input[type="color"] {
+    width: 62px;
+    height: 38px;
+    padding: 2px;
+}
+
+button {
+    padding: 10px 24px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#drawBtn {
+    background-color: red;
+}
+
+#clearBtn {
+    background-color: #d0d0d9;
+}
+
+#myCanvas {
+    display: block;
+    background-color: #ffffff;
+    border: 1px solid #000000;
+}
